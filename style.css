@@ -1,0 +1,66 @@
+body{
+    background-color: rgb(204, 204, 88);
+}
+
+.container{
+    height: 650px;
+    width: 400px;
+background-color: rgb(80, 75, 75);
+border-radius: 20px;
+margin-left: 400px;
+margin-top: 100px;
+border-color: black;
+border:10px
+}
+
+h1{
+    text-align: center;
+    color: white;
+    padding-top: 1%;
+}
+label{ 
+    padding-left: 5%;
+
+}
+select{
+    padding-left: 5%;
+    margin-top: 4%;
+    width: 200px;
+    height: 30px;
+}
+.full{
+     margin-left: 5%;
+    margin-top: 4%;
+    width: 200px;
+    height: 30px;
+}
+.email{
+     margin-left: 5%;
+    margin-top: 4%;
+    width: 200px;
+    height: 30px;
+}
+p{
+    padding-left: 4%;
+}
+.btn{
+    width: 90%;
+    height: 50px;
+
+    background-color: rgb(77, 77, 236);
+    border-radius:10px;
+    margin-top:1px;
+    
+}
+button:hover{
+    background-color: rgb(111, 111, 238);
+}
+
+  textarea {
+    width: 80%;
+   padding-left:4%;
+   padding-right:4%;
+   margin-left: 10%;
+   margin-top:4%;
+  }
+
